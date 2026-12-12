@@ -1,11 +1,15 @@
 # Hi, I'm Dillon Lee — Aggredicus
 
-**Independent research • Interactive scientific software • Open innovation**
+**Independent software development • Interactive research • Open innovation**
 
 I build tools that turn abstract ideas into experiences people can explore, question, test, and improve. My work spans computational science, mathematics, music, geometry, ecological design, and interactive education.
 
+## Help me spend more time building software
+
+I'm seeking **recurring monthly sponsorship** so I can devote more of my working time to developing software, improving existing tools, testing new ideas, and making research and educational resources accessible. If you find my projects useful or want to see what comes next, please consider becoming a monthly sponsor. Consistent support, at any amount, helps me plan sustained development.
+
+[![Become a monthly sponsor](https://img.shields.io/badge/Become_a-Monthly_Sponsor-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
 [![Explore the portfolio](https://img.shields.io/badge/Explore-Research_%26_Software-146e70?style=for-the-badge)](https://aggredicus.github.io/)
-[![Sponsor independent research](https://img.shields.io/badge/Sponsor-Independent_Research-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
 
 ## Selected projects
 
@@ -44,7 +48,7 @@ Scientists, developers, educators, musicians, and curious explorers are welcome.
 
 ## Support the next discovery
 
-[GitHub Sponsors](https://github.com/sponsors/Aggredicus) supports continued independent software development, research, documentation, and education. Financial contributions are voluntary support, not an investment or a promise of scientific outcomes.
+[Become a monthly sponsor on GitHub](https://github.com/sponsors/Aggredicus). Recurring support helps turn occasional development time into sustained work on useful software, improvements, testing, documentation, and independent research. Financial contributions are voluntary support, not an investment or a promise of scientific outcomes.
 
 ---
 
