@@ -9,6 +9,7 @@ I build tools that turn abstract ideas into experiences people can explore, ques
 I'm seeking **recurring monthly sponsorship** so I can devote more of my working time to developing software, improving existing tools, testing new ideas, and making research and educational resources accessible. If you find my projects useful or want to see what comes next, please consider becoming a monthly sponsor. Consistent support, at any amount, helps me plan sustained development.
 
 [![Become a monthly sponsor](https://img.shields.io/badge/Become_a-Monthly_Sponsor-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
+[![Share your first idea](https://img.shields.io/badge/Co--Creation_Lab-Share_your_first_idea-237c58?style=for-the-badge)](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)
 [![Explore the portfolio](https://img.shields.io/badge/Explore-Research_%26_Software-146e70?style=for-the-badge)](https://aggredicus.github.io/)
 
 ## Co-Creation Lab — help decide what gets built
@@ -17,7 +18,7 @@ Monthly sponsorship helps me spend more time building software, and your ideas h
 
 [**Share an idea in Discussions**](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas) · [Browse community discussions](https://github.com/Aggredicus/Aggredicus/discussions)
 
-The Ideas form takes about a minute. You can return and submit as many ideas as you like. Discussions are public; please do not share confidential information. Feedback helps inform development priorities, but implementation depends on feasibility, available time, and community needs. If Discussions has not yet been enabled, the board link will become available after setup.
+**Just became a sponsor?** [Share your first idea now](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas). It takes about a minute, and you can return whenever inspiration strikes. You can also [browse and upvote community proposals](https://github.com/Aggredicus/Aggredicus/discussions/categories/ideas). No additional membership is needed to participate. Discussions are public; please do not share confidential information. Feedback helps inform development priorities, but implementation depends on feasibility, available time, and community needs.
 
 ## Selected projects
 
