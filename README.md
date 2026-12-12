@@ -1,4 +1,4 @@
-# Hi, I'm Dillon Lee — Aggredicus
+# Hi, I'm Dillon Lee, aka Aggredicus
 
 **Independent software development • Interactive research • Open innovation**
 
