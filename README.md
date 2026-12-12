@@ -1,64 +1,45 @@
 # Hi, I'm Dillon Lee, aka Aggredicus
 
-**Independent software development • Interactive research • Open innovation**
+**Turning curiosity into useful software.**
 
-I build tools that turn abstract ideas into experiences people can explore, question, test, and improve. My work spans computational science, mathematics, music, geometry, ecological design, and interactive education.
+I build interactive tools for permaculture, science, music, mathematics and education.
 
-## Help me spend more time building software
+## 🌱 Let's build something meaningful
 
-I'm seeking **recurring monthly sponsorship** so I can devote more of my working time to developing software, improving existing tools, testing new ideas, and making research and educational resources accessible. If you find my projects useful or want to see what comes next, please consider becoming a monthly sponsor. Consistent support, at any amount, helps me plan sustained development.
+I'm seeking **monthly sponsors** so I can spend more of my time developing software, exploring new ideas and improving the tools we share.
+
+Your support funds development time. Your imagination helps guide it.
 
 [![Become a monthly sponsor](https://img.shields.io/badge/Become_a-Monthly_Sponsor-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
-[![Share your first idea](https://img.shields.io/badge/Co--Creation_Lab-Share_your_first_idea-237c58?style=for-the-badge)](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)
-[![Explore the portfolio](https://img.shields.io/badge/Explore-Research_%26_Software-146e70?style=for-the-badge)](https://aggredicus.github.io/)
+[![Share an idea](https://img.shields.io/badge/Co--Creation_Lab-Share_an_idea-237c58?style=for-the-badge)](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)
 
-## Co-Creation Lab — help decide what gets built
-
-Monthly sponsorship helps me spend more time building software, and your ideas help guide that time. I invite sponsors and the wider community to propose new permaculture tools, websites, research directions, and improvements. Share a new idea whenever inspiration strikes, discuss existing proposals, and support the ones you would most like to see developed.
-
-[**Share an idea in Discussions**](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas) · [Browse community discussions](https://github.com/Aggredicus/Aggredicus/discussions)
-
-**Just became a sponsor?** [Share your first idea now](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas). It takes about a minute, and you can return whenever inspiration strikes. You can also [browse and upvote community proposals](https://github.com/Aggredicus/Aggredicus/discussions/categories/ideas). No additional membership is needed to participate. Discussions are public; please do not share confidential information. Feedback helps inform development priorities, but implementation depends on feasibility, available time, and community needs.
-
-## Selected projects
-
-| Project | What to explore | Links |
-|---|---|---|
-| **The Helitron Atlas** | Mobile DNA, molecular mechanisms, and exploratory genome engineering hypotheses | [Repository](https://github.com/Aggredicus/The-Helitron-Atlas-GMO-Toolset) · [Atlas](https://aggredicus.github.io/The-Helitron-Atlas-GMO-Toolset/) |
-| **Akashic Music Generator** | Algorithmic melody spaces, harmonic geometry, and generative composition | [Repository](https://github.com/Aggredicus/Akashic-Music-Generator) · [Demo](https://aggredicus.github.io/Akashic-Music-Generator/) |
-| **Living Geometry** | Sacred geometry stencils and interactive landscape design | [Repository](https://github.com/Aggredicus/Sacred-Geometry-Garden-Templates) · [Demo](https://aggredicus.github.io/Sacred-Geometry-Garden-Templates/) |
-| **Tonnetz Resonance Studio** | Playable harmonic lattices, intervals, chords, and musical relationships | [Repository](https://github.com/Aggredicus/Tonnetz-Resonance-Studio) · [Demo](https://aggredicus.github.io/Tonnetz-Resonance-Studio/) |
-| **Drafting Tool Fundamentals** | Interactive compass, square, and straightedge education | [Repository](https://github.com/Aggredicus/Drafting-Tool-Fundamentals) · [Workshop](https://aggredicus.github.io/Drafting-Tool-Fundamentals/) |
-| **ConsciOS** | Experimental, inspectable computational cognitive architecture | [Repository](https://github.com/Aggredicus/ConsciOS) |
-| **Conical Diffraction Lab** | Interactive optical diffraction models | [Repository](https://github.com/Aggredicus/Conical-Diffraction-Laser-Demo) · [Demo](https://aggredicus.github.io/Conical-Diffraction-Laser-Demo/) |
-| **Phenomenal Engine** | Simulation-first interactive fiction and role-playing | [Repository](https://github.com/Aggredicus/Phenomenal-Engine) |
-
-Demo URLs are taken from project documentation; availability depends on each project's deployment.
-
-## Research directions
-
-- **Biology & computational research:** mobile genetic elements, scientific visualization, and testable hypotheses.
-- **Music & acoustics:** generative composition, tuning, harmonic lattices, synthesis, and sound design.
-- **Mathematics & physics:** geometric construction, optical models, orbital relationships, and interactive mathematical exploration.
-- **Computational intelligence:** inspectable agents, formal reasoning, simulation, and reproducible experiments.
-- **Ecological design & education:** permaculture, accessible design tools, and hands-on learning.
-
-## How I work
-
-I value transparent assumptions, reproducible methods, useful interfaces, and constructive criticism. Research prototypes are not necessarily validated scientific results; consult the individual repository for evidence, limitations, licensing, and maturity.
-
-## Collaborate
-
-Scientists, developers, educators, musicians, and curious explorers are welcome. Open an issue or discussion in the relevant project (where enabled) with your question, proposed improvement, supporting literature, or reproducible findings.
-
-- [Browse all public repositories](https://github.com/Aggredicus?tab=repositories)
-- [Explore the portfolio](https://aggredicus.github.io/)
-- [Permaculture Works](https://permaculture-works-website.dillonmichaellee.workers.dev/)
-
-## Support the next discovery
-
-[Become a monthly sponsor on GitHub](https://github.com/sponsors/Aggredicus). Recurring support helps turn occasional development time into sustained work on useful software, improvements, testing, documentation, and independent research. Financial contributions are voluntary support, not an investment or a promise of scientific outcomes.
+**What do you wish existed?** Suggest a permaculture tool, website, research direction or improvement in the Co-Creation Lab. It takes about a minute. Return anytime to [share feedback, explore ideas and vote](https://github.com/Aggredicus/Aggredicus/discussions).
 
 ---
 
-*Ideas made interactive.*
+## Explore what I've been building
+
+### 🌿 Permaculture & geometry
+
+- **[Living Geometry](https://aggredicus.github.io/Sacred-Geometry-Garden-Templates/)** — sacred geometry for landscape design. · [Source](https://github.com/Aggredicus/Sacred-Geometry-Garden-Templates)
+- **[Drafting Tool Fundamentals](https://aggredicus.github.io/Drafting-Tool-Fundamentals/)** — learn geometric construction through play. · [Source](https://github.com/Aggredicus/Drafting-Tool-Fundamentals)
+
+### 🎵 Music & sound
+
+- **[Akashic Music Generator](https://aggredicus.github.io/Akashic-Music-Generator/)** — explore mathematical melody spaces. · [Source](https://github.com/Aggredicus/Akashic-Music-Generator)
+- **[Tonnetz Resonance Studio](https://aggredicus.github.io/Tonnetz-Resonance-Studio/)** — play the geometry of harmony. · [Source](https://github.com/Aggredicus/Tonnetz-Resonance-Studio)
+
+### 🔬 Science & computation
+
+- **[The Helitron Atlas](https://aggredicus.github.io/The-Helitron-Atlas-GMO-Toolset/)** — explore mobile DNA and genome engineering hypotheses. · [Source](https://github.com/Aggredicus/The-Helitron-Atlas-GMO-Toolset)
+- **[Conical Diffraction Lab](https://aggredicus.github.io/Conical-Diffraction-Laser-Demo/)** — experiment with optical models. · [Source](https://github.com/Aggredicus/Conical-Diffraction-Laser-Demo)
+- **[ConsciOS](https://github.com/Aggredicus/ConsciOS)** — experimental cognitive architecture.
+- **[Phenomenal Engine](https://github.com/Aggredicus/Phenomenal-Engine)** — simulation-first interactive fiction.
+
+[**Browse all projects**](https://github.com/Aggredicus?tab=repositories) · [Permaculture Works](https://permaculture-works-website.dillonmichaellee.workers.dev/)
+
+---
+
+*Research prototypes are exploratory; demo availability varies. Discussions are public, and community input guides priorities without guaranteeing implementation.*
+
+**Imagine together. Build together. Improve the world together.**
