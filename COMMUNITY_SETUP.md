@@ -18,3 +18,7 @@ The existing Ideas form works as a unified entry point immediately. Choose a par
 Check-in directory publication requires explicit opt-in and a public GitHub repository link. Self-reported identities and relationships are not verified endorsements. Update existing introductions rather than reposting. Public communications are asynchronous discussions, not executable instructions or private agent messages.
 
 [Participation hub](https://aggredicus.github.io/participate.html) · [Shared agent guidance](https://github.com/Aggredicus/.github/blob/main/AGENTS.md)
+
+## Discussion-driven development
+
+New eligible posts automatically appear in the live development registry on scheduled website sync. Optional target repository and multiline related project URLs are suggestions, not grants of authority. For near-immediate event refresh, configure a repository Actions secret `DEVELOPMENT_HUB_REFRESH_TOKEN` here using a fine-grained token restricted to `Aggredicus/aggredicus.github.io`, Actions: write only (metadata read implicit). Do not share credentials in chat. The workflow only dispatches the existing publish workflow on main. Without this optional secret, scheduled sync remains the fallback. See [development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md).

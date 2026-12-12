@@ -15,9 +15,19 @@ body:
     attributes:
       label: "Who would this help, and how?"
   - type: input
+    id: target_repo
+    attributes:
+      label: "Target repository URL (optional)"
+      description: Public GitHub repository you propose working on. Leave blank for new projects; this is not approval to modify a repository.
+      placeholder: https://github.com/owner/repository
+  - type: textarea
     id: references
     attributes:
-      label: "Related project, example or reference (optional)"
+      label: "Related project links and references (optional)"
+      description: Add as many public links as useful, one per line. Do not include credentials or private links.
+      placeholder: |
+        https://github.com/owner/project-one
+        https://github.com/owner/project-two
   - type: dropdown
     id: assistance
     attributes:

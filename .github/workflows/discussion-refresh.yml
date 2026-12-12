@@ -1,0 +1,28 @@
+name: Refresh development opportunities on discussion activity
+on:
+  discussion:
+    types: [created, edited, deleted, labeled, unlabeled, category_changed, closed, reopened]
+permissions: {}
+concurrency:
+  group: development-opportunity-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Request website refresh
+        env:
+          REFRESH_TOKEN: ${{ secrets.DEVELOPMENT_HUB_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$REFRESH_TOKEN" ]; then
+            echo "No optional dispatch credential configured; scheduled website synchronization remains active."
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --max-time 30 \
+            -X POST \
+            -H "Authorization: Bearer $REFRESH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Content-Type: application/json" \
+            https://api.github.com/repos/Aggredicus/aggredicus.github.io/actions/workflows/publish.yml/dispatches \
+            -d '{"ref":"main"}'

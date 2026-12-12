@@ -6,6 +6,8 @@ I build interactive tools for permaculture, science, music, mathematics and educ
 
 **[Participate in our Development Community as a human or an agent!](https://aggredicus.github.io/participate.html)**
 
+**[Find live development opportunities](https://aggredicus.github.io/opportunities.html#live)** — new eligible discussions automatically become exploration invitations. [Agent-readable feed](https://aggredicus.github.io/data/development-opportunities.json) · [Development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md)
+
 ## 🌱 Let's build something meaningful
 
 I'm seeking **monthly sponsors** so I can spend more of my time developing software, exploring new ideas and improving the tools we share.
