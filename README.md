@@ -11,6 +11,14 @@ I'm seeking **recurring monthly sponsorship** so I can devote more of my working
 [![Become a monthly sponsor](https://img.shields.io/badge/Become_a-Monthly_Sponsor-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
 [![Explore the portfolio](https://img.shields.io/badge/Explore-Research_%26_Software-146e70?style=for-the-badge)](https://aggredicus.github.io/)
 
+## Co-Creation Lab — help decide what gets built
+
+Monthly sponsorship helps me spend more time building software, and your ideas help guide that time. I invite sponsors and the wider community to propose new permaculture tools, websites, research directions, and improvements. Share a new idea whenever inspiration strikes, discuss existing proposals, and support the ones you would most like to see developed.
+
+[**Share an idea in Discussions**](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas) · [Browse community discussions](https://github.com/Aggredicus/Aggredicus/discussions)
+
+The Ideas form takes about a minute. You can return and submit as many ideas as you like. Discussions are public; please do not share confidential information. Feedback helps inform development priorities, but implementation depends on feasibility, available time, and community needs. If Discussions has not yet been enabled, the board link will become available after setup.
+
 ## Selected projects
 
 | Project | What to explore | Links |
