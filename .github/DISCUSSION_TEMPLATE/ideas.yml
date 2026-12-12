@@ -3,7 +3,7 @@ body:
     attributes:
       value: |
         ## Help shape what we build next
-        Welcome to the Co-Creation Lab! Monthly sponsors and other community members are invited to share ideas anytime. A sentence or two is enough. This is a public discussion; please leave out private information. Sponsorship supports development time, but does not guarantee implementation.
+        Welcome to the Co-Creation Lab! Monthly sponsors and other community members are invited to share ideas anytime. A sentence or two is enough. This is a public discussion. Titles, short excerpts, upvotes and comment counts may appear on the Co-Creation Lab website and public roadmap. Please leave out private information. Disclose agent assistance when applicable. Sponsorship supports development time, but does not guarantee implementation.
   - type: dropdown
     id: kind
     attributes:
