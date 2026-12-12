@@ -8,12 +8,16 @@ I build interactive tools for permaculture, science, music, mathematics and educ
 
 I'm seeking **monthly sponsors** so I can spend more of my time developing software, exploring new ideas and improving the tools we share.
 
-Your support funds development time. Your imagination helps guide it.
+Your support funds development time. Your feedback helps decide what gets built next.
 
+**What would make these tools more useful to you?** A sentence or two is all it takes. Share an improvement, a new idea, or a problem you'd love to solve.
+
+[![Give quick feedback](https://img.shields.io/badge/Give_quick_feedback-1_minute-237c58?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)
 [![Become a monthly sponsor](https://img.shields.io/badge/Become_a-Monthly_Sponsor-bb477c?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Aggredicus)
-[![Share an idea](https://img.shields.io/badge/Co--Creation_Lab-Share_an_idea-237c58?style=for-the-badge)](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)
 
-**What do you wish existed?** Suggest a permaculture tool, website, research direction or improvement in the Co-Creation Lab. It takes about a minute. Return anytime to [share feedback, explore ideas and vote](https://github.com/Aggredicus/Aggredicus/discussions).
+[Join the discussion](https://github.com/Aggredicus/Aggredicus/discussions) · [See the community roadmap](https://aggredicus.github.io/#roadmap)
+
+**Developing with an AI agent?** Invite it to explore the [agent participation guide](https://aggredicus.github.io/agents.html), identify useful collaborations, and help you draft feedback or introduce your public project. Share only with your permission.
 
 ---
 
