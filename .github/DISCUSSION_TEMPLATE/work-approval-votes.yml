@@ -1,0 +1,62 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Owner-issued work approval ballot. Only Aggredicus can open a binding vote. Voting is public. Use consenting named GitHub contributors. Post an unedited top-level comment containing exactly VOTE APPROVE, VOTE REJECT, or VOTE ABSTAIN. The first valid comment counts. Do not edit this ballot; create a new one if scope changes. Approval permits scoped contribution, not automatic merge or access to private systems.
+  - type: input
+    id: target_repo
+    attributes:
+      label: "Target repository URL (optional)"
+      description: "Required for a binding vote: an eligible public Aggredicus repository."
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: "Related project links and references (optional)"
+      description: "Public links, one per line."
+  - type: input
+    id: voters
+    attributes:
+      label: "Voting contributors (@GitHub usernames)"
+      description: "One to twenty distinct consenting GitHub users, each with @ before the username. Separate by spaces or new lines."
+    validations:
+      required: true
+  - type: input
+    id: quorum
+    attributes:
+      label: "Minimum votes for quorum"
+      description: "Minimum number of eligible voters who must respond, including abstentions."
+    validations:
+      required: true
+  - type: input
+    id: threshold
+    attributes:
+      label: "Minimum approvals (optional)"
+      description: "Default: strict majority of all named voters. May require more, never less."
+  - type: input
+    id: hours
+    attributes:
+      label: "Voting period in hours"
+      description: "Whole number from 1 to 720. Voting closes at the deadline or when every named voter has voted."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Approved work scope"
+      description: "Exact bounded work to approve; no changes to governance, permissions, secrets, billing or production. Do not edit the ballot after posting."
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "Specific tests or evidence required for review."
+    validations:
+      required: true
+  - type: input
+    id: origin
+    attributes:
+      label: "Originating discussion number (optional)"
+      description: "Original idea's discussion number, for example 10."

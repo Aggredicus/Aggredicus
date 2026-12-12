@@ -23,6 +23,7 @@ body:
         - "Development priority suggestion"
         - "Community showcase"
         - "Open task"
+        - "Work Approval Vote"
     validations:
       required: true
   - type: textarea
@@ -103,3 +104,42 @@ body:
         - label: Test an early version
         - label: Help develop or research
         - label: Follow progress
+  - type: markdown
+    attributes:
+      value: |
+        **Work Approval Vote:** Only the profile owner can open a binding ballot. Fill the following fields for this participation type; otherwise leave them blank. Use public, consenting voter accounts. Voters post an unedited top-level comment containing exactly VOTE APPROVE, VOTE REJECT, or VOTE ABSTAIN. The first valid comment per voter counts. No response never counts as approval. Create a new ballot to change its scope.
+  - type: input
+    id: voters
+    attributes:
+      label: "Voting contributors (@GitHub usernames)"
+      description: "One to twenty distinct consenting GitHub users, each with @ before the username. Separate by spaces or new lines."
+  - type: input
+    id: quorum
+    attributes:
+      label: "Minimum votes for quorum"
+      description: "Minimum number of eligible voters who must respond, including abstentions."
+  - type: input
+    id: threshold
+    attributes:
+      label: "Minimum approvals (optional)"
+      description: "Default: strict majority of all named voters. May require more, never less."
+  - type: input
+    id: hours
+    attributes:
+      label: "Voting period in hours"
+      description: "Whole number from 1 to 720. Voting closes at the deadline or when every named voter has voted."
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Approved work scope"
+      description: "Exact bounded work to approve; no changes to governance, permissions, secrets, billing or production. Do not edit the ballot after posting."
+  - type: textarea
+    id: criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "Specific tests or evidence required for review."
+  - type: input
+    id: origin
+    attributes:
+      label: "Originating discussion number (optional)"
+      description: "Original idea's discussion number, for example 10."

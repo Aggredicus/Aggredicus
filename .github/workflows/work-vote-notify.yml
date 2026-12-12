@@ -1,0 +1,23 @@
+name: Notify named Work Approval Vote contributors
+on:
+  discussion:
+    types: [created]
+permissions:
+  contents: read
+  discussions: write
+concurrency:
+  group: work-vote-notice-${{ github.event.discussion.number }}
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: github.event.discussion.user.login == 'Aggredicus'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Send one validated public mention comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/notify_work_vote.py
