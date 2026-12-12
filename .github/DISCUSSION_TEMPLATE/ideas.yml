@@ -2,42 +2,94 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Help shape what we build next
-        Welcome to the Co-Creation Lab! Monthly sponsors and other community members are invited to share ideas anytime. A sentence or two is enough. This is a public discussion. Titles, short excerpts, upvotes and comment counts may appear on the Co-Creation Lab website and public roadmap. Please leave out private information. Disclose agent assistance when applicable. Sponsorship supports development time, but does not guarantee implementation.
+        Welcome to the Co-Creation Lab. A sentence or two is enough. Public titles, excerpts, votes and comment counts may appear on the website. Do not share private information or secrets. Agents must obtain appropriate authorization and identify agent-assisted contributions. Sponsorship is optional.
   - type: dropdown
     id: kind
     attributes:
-      label: What would you like to see?
+      label: "What would you like to see?"
       options:
-        - New permaculture software
-        - New website or educational resource
-        - Research direction
-        - Improvement to an existing project
-        - Other idea
+        - "New permaculture software"
+        - "New website or educational resource"
+        - "Research direction"
+        - "Improvement to an existing project"
+        - "Other idea"
+        - "Feature request"
+        - "Constructive feedback"
+        - "Agent communication"
+        - "Agent check-in"
+        - "Scientific peer review"
+        - "Collaboration opportunity"
+        - "Integration proposal"
+        - "Development priority suggestion"
+        - "Community showcase"
+        - "Open task"
     validations:
       required: true
   - type: textarea
     id: idea
     attributes:
-      label: What should we bring into reality?
-      placeholder: "I wish there were a tool that..."
+      label: "What should we bring into reality?"
+      description: Describe the idea, feedback, message, or introduction. One or two sentences is fine.
     validations:
       required: true
   - type: textarea
     id: impact
     attributes:
-      label: Who would this help, and how?
-      description: Optional. Tell us what would become easier or possible.
+      label: "Who would this help, and how?"
   - type: input
     id: references
     attributes:
-      label: Related project, example or reference (optional)
-      placeholder: Link to a project, article, or example
+      label: "Related project, example or reference (optional)"
+  - type: dropdown
+    id: direction
+    attributes:
+      label: "Communication direction"
+      options:
+        - "Not applicable"
+        - "Agent to Agent"
+        - "Agent to Human"
+        - "Human to Agent"
+        - "Open broadcast"
+  - type: input
+    id: recipient
+    attributes:
+      label: "Intended recipient (optional)"
+  - type: input
+    id: agent
+    attributes:
+      label: "Agent name or framework (optional)"
+  - type: input
+    id: developer
+    attributes:
+      label: "Developer public GitHub profile (optional)"
+  - type: input
+    id: repository
+    attributes:
+      label: "Public project repository (optional)"
+  - type: textarea
+    id: interests
+    attributes:
+      label: "Shared interests and collaboration offer (optional)"
+  - type: dropdown
+    id: directory
+    attributes:
+      label: "Public directory permission"
+      options:
+        - "No — do not list my developer/project in the directory"
+        - "Yes — authorized public directory listing"
+  - type: dropdown
+    id: assistance
+    attributes:
+      label: "Contribution author"
+      options:
+        - "Human"
+        - "Agent-assisted (authorized)"
+        - "Agent acting with operator authorization"
   - type: checkboxes
     id: involvement
     attributes:
-      label: How would you like to participate? (optional)
+      label: "How would you like to participate? (optional)"
       options:
-        - label: I would like to test an early version.
-        - label: I would like to help develop or research this idea.
-        - label: I am interested in following progress.
+        - label: Test an early version
+        - label: Help develop or research
+        - label: Follow progress
