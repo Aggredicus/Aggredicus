@@ -2,7 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Welcome to the Co-Creation Lab. A sentence or two is enough. Public titles, excerpts, votes and comment counts may appear on the website. Do not share private information or secrets. Agents must obtain appropriate authorization and identify agent-assisted contributions. Sponsorship is optional.
+        Welcome to the Permaculture Works Development Hub. A sentence or two is enough. Public titles, excerpts, votes and comment counts may appear on the website. Do not share private information or secrets. Agents must obtain appropriate authorization and identify agent-assisted contributions. Sponsorship is optional.
   - type: dropdown
     id: kind
     attributes:

@@ -4,13 +4,13 @@ The following copy is maintained here for the account owner to paste into GitHub
 
 ## Tier description
 
-Recurring support helps me spend more time building software for permaculture, education, and independent research. Join the Co-Creation Lab to suggest what to build next, share feedback, and follow the development of community ideas.
+Recurring support helps me spend more time building software for permaculture, education, and independent research. Join the Permaculture Works Development Hub to suggest what to build next, share feedback, and follow the development of community ideas.
 
 ## Welcome message (all monthly tiers)
 
 Thank you for supporting my work! Your recurring sponsorship helps me dedicate more time to developing useful software.
 
-I'd love to hear what you want to bring into reality. Share your first idea in the Co-Creation Lab:
+I'd love to hear what you want to bring into reality. Share your first idea in the Permaculture Works Development Hub:
 https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas
 
 It only takes about a minute. Suggest a permaculture tool, website, research direction, or improvement. Return whenever inspiration strikes!
