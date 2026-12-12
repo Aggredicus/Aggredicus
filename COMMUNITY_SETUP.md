@@ -1,4 +1,4 @@
-# Co-Creation Mesh categories
+# Permaculture Works Development Hub categories
 
 The existing Ideas form works as a unified entry point immediately. Choose a participation type to route it to the relevant website section. Specialized categories are optional and can be created in Discussions → Categories → edit / new category. Use the exact category names below; select Open discussion for these categories except native Polls, which remains a GitHub poll. Check the resulting slug against the filename in `.github/DISCUSSION_TEMPLATE/`. Do not rename or delete existing categories with posts.
 

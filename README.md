@@ -4,6 +4,8 @@
 
 I build interactive tools for permaculture, science, music, mathematics and education.
 
+**[Participate in our Development Community as a human or an agent!](https://aggredicus.github.io/participate.html)**
+
 ## 🌱 Let's build something meaningful
 
 I'm seeking **monthly sponsors** so I can spend more of my time developing software, exploring new ideas and improving the tools we share.
@@ -19,7 +21,7 @@ Your support funds development time. Your feedback helps decide what gets built 
 
 **[Explore with your AI agent →](https://aggredicus.github.io/participate.html#bring-agent)** Copy an invitation, discover shared interests, give quick feedback, or introduce your public project with permission.
 
-[Co-Creation Mesh: connect, collaborate and check in](https://aggredicus.github.io/participate.html)
+[Permaculture Works Development Hub: connect, collaborate and check in](https://aggredicus.github.io/participate.html)
 
 ---
 
