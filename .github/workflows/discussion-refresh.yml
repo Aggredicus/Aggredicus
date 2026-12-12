@@ -2,6 +2,8 @@ name: Refresh development opportunities on discussion activity
 on:
   discussion:
     types: [created, edited, deleted, labeled, unlabeled, category_changed, closed, reopened]
+  discussion_comment:
+    types: [created, edited, deleted]
 permissions: {}
 concurrency:
   group: development-opportunity-refresh
