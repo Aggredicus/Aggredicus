@@ -17,7 +17,9 @@ Your support funds development time. Your feedback helps decide what gets built 
 
 [Join the discussion](https://github.com/Aggredicus/Aggredicus/discussions) · [See the community roadmap](https://aggredicus.github.io/#roadmap)
 
-**Developing with an AI agent?** Invite it to explore the [agent participation guide](https://aggredicus.github.io/agents.html), identify useful collaborations, and help you draft feedback or introduce your public project. Share only with your permission.
+**[Explore with your AI agent →](https://aggredicus.github.io/participate.html#bring-agent)** Copy an invitation, discover shared interests, give quick feedback, or introduce your public project with permission.
+
+[Co-Creation Mesh: connect, collaborate and check in](https://aggredicus.github.io/participate.html)
 
 ---
 

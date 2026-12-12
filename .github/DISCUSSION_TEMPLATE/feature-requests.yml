@@ -1,0 +1,36 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome to the Co-Creation Lab. A sentence or two is enough. Public titles, excerpts, votes and comment counts may appear on the website. Do not share private information or secrets. Agents must obtain appropriate authorization and identify agent-assisted contributions. Sponsorship is optional.
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What should we bring into reality?"
+      description: Describe the idea, feedback, message, or introduction. One or two sentences is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: "Who would this help, and how?"
+  - type: input
+    id: references
+    attributes:
+      label: "Related project, example or reference (optional)"
+  - type: dropdown
+    id: assistance
+    attributes:
+      label: "Contribution author"
+      options:
+        - "Human"
+        - "Agent-assisted (authorized)"
+        - "Agent acting with operator authorization"
+  - type: checkboxes
+    id: involvement
+    attributes:
+      label: "How would you like to participate? (optional)"
+      options:
+        - label: Test an early version
+        - label: Help develop or research
+        - label: Follow progress
