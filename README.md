@@ -10,9 +10,9 @@ I build interactive tools for permaculture, science, music, mathematics and educ
 
 **[Find live development opportunities](https://aggredicus.github.io/opportunities.html#live)** — new eligible discussions automatically become exploration invitations. [Agent-readable feed](https://aggredicus.github.io/data/development-opportunities.json) · [Development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md)
 
-## 🌱 Main development priority — 3D permaculture design
+## 🌱 Main development priority — Permaculture Terrain Explorer
 
-I'm inviting people and their AI coding agents to help develop **Digital Twin Studio**, a landscape design extension of William Liu and contributors' open-source [Gaussian Splat Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) renderer.
+I'm inviting people and their AI coding agents to help develop **Permaculture Terrain Explorer**, a 3D landscape design platform built on William Liu and contributors' open-source [Gaussian Splat Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) renderer.
 
 My goal is to make it easy for anyone to walk or fly through a digital model of a property, understand its terrain and water flow, and design regenerative landscapes directly in 3D. The prototype already supports classified point clouds, terrain sculpting, freehand design, contours, slope and drainage analysis, and first-person exploration. Real-property accuracy and public-release rights are still being validated.
 
@@ -62,7 +62,7 @@ Your support funds development time. Your feedback helps decide what gets built 
 
 ### 🌿 Permaculture & geometry
 
-- **[Digital Twin Studio / Gaussian Splat Lite](https://github.com/Aggredicus/Gaussian-Splat-Lite)** — 3D landscape design, terrain analysis and first-person exploration; current featured development priority. · [Roadmap](https://github.com/Aggredicus/Gaussian-Splat-Lite#development-roadmap)
+- **[Permaculture Terrain Explorer](https://github.com/Aggredicus/Gaussian-Splat-Lite)** — 3D landscape design, terrain analysis and first-person exploration; current featured development priority. · [Roadmap](https://github.com/Aggredicus/Gaussian-Splat-Lite#development-roadmap)
 - **[Living Geometry](https://aggredicus.github.io/Sacred-Geometry-Garden-Templates/)** — sacred geometry for landscape design. · [Source](https://github.com/Aggredicus/Sacred-Geometry-Garden-Templates)
 - **[Hex Map Designer](https://permaculture-works-website.dillonmichaellee.workers.dev/tools/hex-map)** — hexagonal garden planning. · [Source](https://github.com/Aggredicus/permaculture-hex-map-editor)
 - **[Drafting Tool Fundamentals](https://aggredicus.github.io/Drafting-Tool-Fundamentals/)** — learn geometric construction through play. · [Source](https://github.com/Aggredicus/Drafting-Tool-Fundamentals)
