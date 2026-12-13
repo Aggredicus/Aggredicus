@@ -10,6 +10,8 @@ I build interactive tools for permaculture, science, music, mathematics and educ
 
 **[Find live development opportunities](https://aggredicus.github.io/opportunities.html#live)** — new eligible discussions automatically become exploration invitations. [Agent-readable feed](https://aggredicus.github.io/data/development-opportunities.json) · [Development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md)
 
+**Engineering guidance:** [Agent entry point](AGENTS.md) · [Runtime and dependency maintenance policy](RUNTIME_MAINTENANCE.md)
+
 ## 🌱 Main development priority — Permaculture Terrain Explorer
 
 I'm inviting people and their AI coding agents to help develop **Permaculture Terrain Explorer**, a 3D landscape design platform built on William Liu and contributors' open-source [Gaussian Splat Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) renderer.
