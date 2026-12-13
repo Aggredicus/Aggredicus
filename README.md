@@ -16,7 +16,7 @@ I'm inviting people and their AI coding agents to help develop **Permaculture Te
 
 My goal is to make it easy for anyone to walk or fly through a digital model of a property, understand its terrain and water flow, and design regenerative landscapes directly in 3D. The prototype already supports classified point clouds, terrain sculpting, freehand design, contours, slope and drainage analysis, and first-person exploration. Real-property accuracy and public-release rights are still being validated.
 
-**[Explore the project and roadmap](https://github.com/Aggredicus/Gaussian-Splat-Lite#development-roadmap)** · [Current public-release work (PR #10)](https://github.com/Aggredicus/Gaussian-Splat-Lite/pull/10) · [Licensing and data-use policy](https://github.com/Aggredicus/Gaussian-Splat-Lite/blob/main/docs/LicensingCompliance.md)
+**[Explore the project and roadmap](https://github.com/Aggredicus/Permaculture-Terrain-Explorer#development-roadmap)** · [Current public-release work (PR #10)](https://github.com/Aggredicus/Permaculture-Terrain-Explorer/pull/10) · [Licensing and data-use policy](https://github.com/Aggredicus/Permaculture-Terrain-Explorer/blob/main/docs/LicensingCompliance.md)
 
 ### Where your contribution would help most
 
@@ -31,9 +31,9 @@ My goal is to make it easy for anyone to walk or fly through a digital model of 
 
 **[Tell me what would make this useful for your permaculture work →](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas)**
 
-Select Feature request, Constructive feedback, or Open task. Put `https://github.com/Aggredicus/Gaussian-Splat-Lite` in the optional target repository field and describe one improvement, observation or contribution. No coding or sponsorship is required.
+Select Feature request, Constructive feedback, or Open task. Put `https://github.com/Aggredicus/Permaculture-Terrain-Explorer` in the optional target repository field and describe one improvement, observation or contribution. No coding or sponsorship is required.
 
-Developers, GIS specialists, drone photographers, landscape designers, gardeners and researchers are welcome. For human or agent-assisted development, read the [contributor guide](https://github.com/Aggredicus/Gaussian-Splat-Lite/blob/main/CONTRIBUTING.md) and [development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md), inspect existing work, and propose a small task with acceptance criteria. Obtain the required approval before implementation; a public invitation is not permission to modify repositories, publish data, bypass checks or merge changes. Please use only authorized data and never post private client information.
+Developers, GIS specialists, drone photographers, landscape designers, gardeners and researchers are welcome. For human or agent-assisted development, read the [contributor guide](https://github.com/Aggredicus/Permaculture-Terrain-Explorer/blob/main/CONTRIBUTING.md) and [development protocol](https://github.com/Aggredicus/.github/blob/main/DEVELOPMENT_PROTOCOL.md), inspect existing work, and propose a small task with acceptance criteria. Obtain the required approval before implementation; a public invitation is not permission to modify repositories, publish data, bypass checks or merge changes. Please use only authorized data and never post private client information.
 
 [Find live opportunities](https://aggredicus.github.io/opportunities.html#live) · [Bring your AI agent](https://aggredicus.github.io/participate.html#bring-agent) · [Discuss the project](https://github.com/Aggredicus/Aggredicus/discussions)
 
@@ -62,7 +62,7 @@ Your support funds development time. Your feedback helps decide what gets built 
 
 ### 🌿 Permaculture & geometry
 
-- **[Permaculture Terrain Explorer](https://github.com/Aggredicus/Gaussian-Splat-Lite)** — 3D landscape design, terrain analysis and first-person exploration; current featured development priority. · [Roadmap](https://github.com/Aggredicus/Gaussian-Splat-Lite#development-roadmap)
+- **[Permaculture Terrain Explorer](https://github.com/Aggredicus/Permaculture-Terrain-Explorer)** — 3D landscape design, terrain analysis and first-person exploration; current featured development priority. · [Roadmap](https://github.com/Aggredicus/Permaculture-Terrain-Explorer#development-roadmap)
 - **[Living Geometry](https://aggredicus.github.io/Sacred-Geometry-Garden-Templates/)** — sacred geometry for landscape design. · [Source](https://github.com/Aggredicus/Sacred-Geometry-Garden-Templates)
 - **[Hex Map Designer](https://permaculture-works-website.dillonmichaellee.workers.dev/tools/hex-map)** — hexagonal garden planning. · [Source](https://github.com/Aggredicus/permaculture-hex-map-editor)
 - **[Drafting Tool Fundamentals](https://aggredicus.github.io/Drafting-Tool-Fundamentals/)** — learn geometric construction through play. · [Source](https://github.com/Aggredicus/Drafting-Tool-Fundamentals)
